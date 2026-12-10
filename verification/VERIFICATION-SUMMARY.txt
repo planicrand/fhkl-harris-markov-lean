@@ -1,0 +1,13 @@
+FHKL Completion: all five remaining admissions discharged.
+Replay date: 2026-12-10.
+Lean 4.24.0 (797c613eb9b6d4ec95db23e3e00af9ac6657f24b).
+Mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+Baseline checkpoint ZIP SHA-256: 45820238443c8c94538feb5eaef6bce72908aab457e7ccc03062fde1b9d81f71.
+
+All fourteen original declarations in FHKLCompletion.lean have unchanged
+signature text; the analytic interface module and pinned manifest are unchanged.
+The source contains no sorry, admit, unsafe or new axiom commands.
+lake build: 7385 jobs, successful.
+lake env lean -DwarningAsError=true AuditCompletion.lean: successful.
+Audit: 15 declarations, each depending only on propext, Classical.choice,
+and Quot.sound. The full statements and dependencies appear in FULL-AUDIT.txt.

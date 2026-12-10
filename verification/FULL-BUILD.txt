@@ -1,0 +1,12 @@
+ℹ [7353/7385] Replayed FHKL
+info: FHKL.lean:448:0: 'FHKL.lower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:449:0: 'FHKL.upper_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:450:0: 'FHKL.not_eventual_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:451:0: 'FHKL.not_paper_eventual_linear_of_RSLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:452:0: 'FHKL.compare_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:453:0: 'FHKL.not_K_eventual_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FHKL.lean:454:0: 'FHKL.K_dlogd_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7381/7385] Built FHKLCompletionPhase (7.5s)
+✔ [7382/7385] Built FHKLCompletionVerified (6.8s)
+✔ [7384/7385] Built FHKLCompletion (4.6s)
+Build completed successfully (7385 jobs).

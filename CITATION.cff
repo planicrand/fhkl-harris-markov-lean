@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying preprint."
+title: "Sharp Asymptotics of Harris–Markov Constants and Pointwise Sensitivity of Homogeneous Walsh Polynomials"
+authors:
+  - family-names: Murakami
+    given-names: Teruaki
+version: "0.6"
+date-released: "2026-12-10"
